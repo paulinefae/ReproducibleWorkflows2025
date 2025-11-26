@@ -1,3 +1,4 @@
 git add [file] #staging
 git commit -m "Message" #commit
+git branch
 
