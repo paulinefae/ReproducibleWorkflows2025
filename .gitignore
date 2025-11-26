@@ -1,0 +1,6 @@
+*docx
+.Rapp.history
+*.csv
+*.png
+*.zip
+*.mp4
